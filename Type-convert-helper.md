@@ -7,3 +7,13 @@ In each script there is a helper available with name `$`
 
 * `$.toDecimal( object )`
  * converts object (string, number) to a decimal (java.math.BigDecimal)
+
+## example
+```groovy
+select = {Decimal PET_ID->
+    ROOT.document.pets.pet.find{ $.toDecimal(it.id)==PET_ID }.collect{ [
+        PET_NAME   : it.name,
+        PET_BIRTH  : $.toDate(it.birth),
+    ] }
+}
+```
