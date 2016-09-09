@@ -19,7 +19,7 @@ groodbc:org:<here any groovy code that returns data>
 ```
 
 
-### for example url with json fileparsing:
+### for example url with parsing of json file:
 ```groovy
 groodbc:org: new groovy.json.JsonSlurper().parse( new File("./test/data/test.json").newReader("UTF-8") )
 ```
