@@ -34,7 +34,7 @@ GDBConnection connection = new GDBConnection(data);
 ```
 
 ## dataset/resultset
-###sample data
+### sample data
 ```json
 {"menu": {
   "id": "file",
