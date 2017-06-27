@@ -79,4 +79,8 @@ select = {->
 the groovy-all jar library
 https://mvnrepository.com/artifact/org.codehaus.groovy/groovy-all/2.4.6
 
+## installation
+just add the following libraries into your BIRT/Jasper project:
+- latest groodbc-trunk.rXX.jar : https://github.com/char-com-ua/groodbc/releases
+- groovy-all-XXX.jar : https://mvnrepository.com/artifact/org.codehaus.groovy/groovy-all/2.4.6
 
